@@ -139,7 +139,7 @@ duration_ms = 250
 "Mod+T"      = "spawn ghostty"
 "Mod+Return" = "spawn ghostty"
 "Mod+B"      = "spawn flatpak run app.zen_browser.zen"
-"Mod+E"      = "spawn nautilus"
+"Mod+E"      = "spawn luciole"
 
 # --- Noctalia IPC (verbatim) ------------------------------------------------
 "Mod+R"     = "spawn noctalia msg panel-toggle launcher"
