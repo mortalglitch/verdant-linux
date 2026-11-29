@@ -84,6 +84,18 @@ git lfs install --system
 # Enabling it makes the clock sync itself the moment a network is up.
 systemctl enable systemd-timesyncd.service
 
+### Input Remapper — per-device keyboard/mouse remapping (evdev-based, works under Wayland)
+# Fedora repo (input-remapper 2.2.x, noarch — service + GTK GUI in one package).
+# The package ships input-remapper.service UNENABLED (uBlue's system-preset
+# disables everything by default — verified: `systemctl preset` leaves it
+# disabled), so enable it explicitly: the unit is Type=dbus,
+# WantedBy=default.target, and comes up at boot on the installed system.
+# No `--now` here — there is no running systemd in the build container; the
+# enablement symlink IS the persistent part and the service starts on first
+# boot. Remapping profiles live per-user in ~/.config/input-remapper/.
+dnf5 -y install input-remapper
+systemctl enable input-remapper.service
+
 ### Umbriel + Noctalia + greeter stack (PINNED — vendored RPMs from `just pin-deps`)
 # Installed from the local pinned set ONLY; the live Terra repo is never
 # consulted, so the Terra layer is exactly what pins.toml says it is. The
