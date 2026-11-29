@@ -17,6 +17,8 @@ a9972d6b141f80a02ecec196d0967ef5cce0788bb09cba0c5ceac0dee3c6b09e  gtk4-layer-she
 afd8b73337e1ad0a4a5530905fa1b46d5fdff39ad88b197272379db2b6b32083  libqalculate-5.11.0-3.fc45.x86_64.rpm
 1c34d734298f8eb9e381e2a62ab90fa365ca09d6a5a27303279e0fdeab518466  libseat-0.9.3-2.fc45.x86_64.rpm
 dd4ae71cf70b0356cd3c06c60e3fa684fb71a4193c13915f4a309b47f8440bb1  lsb_release-3.3-9.fc45.noarch.rpm
+5868f924a8e313151aa7e69a75dae126bd5c9cdba5871319492cb9d1d3107047  luciole-nightly-0:0^20261128git.f2aaa9f-1.fc45.x86_64.rpm
+5204eaf3ac4cca0071d292befb5f1e11d300282159539ed7e3946cc2549ab055  luciole-nightly-bash-completion-0:0^20261128git.f2aaa9f-1.fc45.noarch.rpm
 d65ddff3c84dc91fd5260632e74e35d736385624058b1bca3992399c86f98d12  md4c-0.5.3-2.fc45.x86_64.rpm
 877260da9aa1c6cdb504bd383da248ac232e643cae351e4beafc6c0337d34948  nautilus-python-4.1.0-12.fc45.x86_64.rpm
 60f6ccc8b39fbec8204cd34740635153358a7a799067fbb5a4e395cdc851cf00  ncurses-term-6.6-3.fc45.noarch.rpm
@@ -27,5 +29,6 @@ f3ae3af984a168fc5eb2b0c6a12b6aab057bfc9bd40f5d280a99a50324d89d17  tomlplusplus-3
 fd44a762d413d34c3823e3fa8acce5cce24e18e1af8ce60b83fc60b29dd0543d  wlroots-0.20.2-2.fc45.x86_64.rpm
 84c33db3fd0b0d04e4fcd2a8dfc406679f61670a36bda2dc8efcb08af215c5e3  xcb-util-errors-1.0.1-8.fc45.x86_64.rpm
 f8cae6d8e8c47c5f38021d1d8c6e38d1db526dcdaa7507bdbbbb1455cb9d7aa9  xdg-desktop-portal-umbriel-nightly-0:0^20261127git.da68a43-1.fc45.x86_64.rpm
+5f9784fda402fd128c40291abd2415755125291daec0bc6191fd18ae5ff28068  xdg-terminal-exec-0.14.3-1.fc45.noarch.rpm
 bb76e0df2cf7cda8a07f8bc67bc514f907802435bee7d6192ebdb3f32a0ce3f7  xrandr-1.5.4-3.fc45.x86_64.rpm
 2b586978f9ca1d7e420f6efea8c7130addad9be934d5827dcf09b69e85efd8c4  xwayland-satellite-0.8.3-1.fc45.x86_64.rpm

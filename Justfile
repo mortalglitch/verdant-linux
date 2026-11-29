@@ -193,9 +193,10 @@ build-nvidia $target_image=image_name $tag=default_tag:
 # The download set is computed INSIDE a container based on the pinned base
 # image, so "what dnf downloads" == "what build.sh needs" exactly: the closure
 # of the Terra packages minus everything the base already provides. The set is
-# the Umbriel/Noctalia/greeter stack plus ghostty — a Terra-only convenience
-# package build.sh installs that has no Fedora equivalent, so it must be pinned
-# too or the build can't install it with the live Terra repo disabled.
+# the Umbriel/Noctalia/greeter stack plus ghostty and luciole (Luciole file
+# manager) — Terra-only convenience packages with no Fedora equivalent, so
+# they must be pinned or the build can't install them with the live Terra
+# repo disabled.
 #
 # Usage:
 #   just pin-deps         # pin against the base digest already in pins.toml
@@ -232,7 +233,7 @@ pin-deps *args:
       -c 'set -euo pipefail
           ARCH=$(uname -m)
           dnf5 clean all >/dev/null 2>&1 || true
-          dnf5 -y download --resolve --arch="$ARCH" --destdir=/out umbriel-nightly noctalia-nightly noctalia-greeter greetd ghostty
+          dnf5 -y download --resolve --arch="$ARCH" --destdir=/out umbriel-nightly noctalia-nightly noctalia-greeter greetd ghostty luciole-nightly
          '
     # collect into the repo (wipe stale pins first)
     mkdir -p vendored_rpms
@@ -263,7 +264,7 @@ pin-deps *args:
     } > "$PINS"
     for i in "${!FILES[@]}"; do
       case "${NAMES[$i]}" in
-        umbriel-nightly|noctalia-nightly|noctalia-greeter|greetd|ghostty)
+        umbriel-nightly|noctalia-nightly|noctalia-greeter|greetd|ghostty|luciole-nightly)
           echo "${NAMES[$i]} = \"${VERSIONS[$i]}-${RELEASES[$i]}\"" >> "$PINS"
           ;;
       esac

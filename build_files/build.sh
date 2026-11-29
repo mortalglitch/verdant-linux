@@ -105,7 +105,7 @@ systemctl enable input-remapper.service
 # dependency must already be satisfied by the base image (it is — pin-deps
 # computed the download set inside a container based on this same pinned
 # base). This one command installs the whole vendored closure (umbriel,
-# noctalia, the greeter, and their not-in-base dependencies).
+# noctalia, the greeter, ghostty, luciole, and their not-in-base dependencies).
 ( cd /ctx/vendored_rpms && sha256sum --check --strict ../pins.sha256 )
 dnf5 -y install --disablerepo='*' /ctx/vendored_rpms/*.rpm
 
