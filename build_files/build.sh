@@ -365,6 +365,20 @@ if [[ -d /tmp/akmods-rpms ]]; then
   # Needs network (pulls a few packages). AKMODNV_PATH defaults to /tmp/akmods-rpms.
   IMAGE_NAME=silverblue /tmp/akmods-rpms/ublue-os/nvidia-install.sh
 
+  # --- zstd sync -----------------------------------------------------------
+  # nvidia-install.sh's dnf transaction installs live-repo packages, and the
+  # live F45 repo can carry a NEWER libzstd than the pinned base (base is
+  # frozen at pin time: 1.5.7, live repo moved to 1.6.0 on 2026-11-23+). dnf
+  # only upgrades packages in the transaction, so the zstd CLI stays at the
+  # base's frozen version and then refuses to run ("incorrect library version
+  # (expecting : 1.5.7 ; actual : 1.6.0)") — dracut's initramfs compression
+  # dies on it. Sync the zstd pair to the live version before dracut. Same
+  # base-vs-live drift class as the mesa sync above. A full `dnf5 upgrade` is
+  # NOT an option: it would move kernel-core off the version the akmods kmod
+  # is built against.
+  dnf5 -y upgrade zstd libzstd
+  # -----------------------------------------------------------------------
+
   # Rebuild the initramfs so the nvidia module is present on the next boot —
   # the README's one extra step. --no-hostonly so it works on any hardware (not
   # just the build container), --add ostree for the bootc/ostree boot path,
