@@ -6,7 +6,7 @@ c3e73ec6a7c57b3733ea1a1f1133fa041e7e92f8b7b1abac4c5ac4605b618c4f  ghostty-0:1.3.
 b59f3361bf02a0771dafa58750edcf361676d5e53a00aa7f9958b08f7da02e69  ghostty-shell-integration-0:1.3.1-3.fc45.noarch.rpm
 581490a140f3a4283c310d736b2e6060dc11460a2469da05b8dc438d176d4adb  ghostty-terminfo-0:1.3.1-3.fc45.noarch.rpm
 df93f6b086a931e8cc930aeea307e43a2700ec108fb85dcb2fb86c99b0b7b823  ghostty-vim-0:1.3.1-3.fc45.noarch.rpm
-39458eecca44e054b007be2f66d72808fc1c8026e78cfeedefee757794a2c022  gpu-screen-recorder-0:6.1.7-1.fc45.x86_64.rpm
+91105927e389fd45193e85bbd49be7753fd8a4c1fce257d7dd1c1c30630b97c0  gpu-screen-recorder-0:6.2.0-1.fc45.x86_64.rpm
 d0cdb48950ebee6977708f0771792cfc5dd22e60f9f5c6d58e90d9401f24cc77  greetd-0.10.3-12.fc45.x86_64.rpm
 59a5d45a664de1c36c18a2876c7e85add50fa30209854dd15a7585d1ab231a59  greetd-selinux-0.10.3-12.fc45.noarch.rpm
 a9972d6b141f80a02ecec196d0967ef5cce0788bb09cba0c5ceac0dee3c6b09e  gtk4-layer-shell-1.3.0-3.fc45.x86_64.rpm
@@ -21,11 +21,11 @@ d65ddff3c84dc91fd5260632e74e35d736385624058b1bca3992399c86f98d12  md4c-0.5.3-2.f
 877260da9aa1c6cdb504bd383da248ac232e643cae351e4beafc6c0337d34948  nautilus-python-4.1.0-12.fc45.x86_64.rpm
 60f6ccc8b39fbec8204cd34740635153358a7a799067fbb5a4e395cdc851cf00  ncurses-term-6.6-3.fc45.noarch.rpm
 717381b83fc7fe9cc997a4cf45d8761026f51659f91e55c9d5ed5511c691c4c6  noctalia-greeter-0:1.7.1-2.fc45.x86_64.rpm
-a196df3bc1234eb39bc2c7165f6bda6bcf27581240093be62e427477c948ffbe  noctalia-nightly-0:5.6.0^20261122git.2b54131-1.fc45.x86_64.rpm
+3db4fadfcd93d9acfdf7b4c47c9ad199204ce64f1206c34e81f96422e6ef2694  noctalia-nightly-0:5.6.0^20261129git.8ed1da7-1.fc45.x86_64.rpm
 f3ae3af984a168fc5eb2b0c6a12b6aab057bfc9bd40f5d280a99a50324d89d17  tomlplusplus-3.4.0-8.fc45.x86_64.rpm
 048673e58ad9b39f8eefda623b453d9a254f1cdff411d7a959acea495b9933da  umbriel-nightly-0:0^20261122git.3d7052f-1.fc45.x86_64.rpm
 fd44a762d413d34c3823e3fa8acce5cce24e18e1af8ce60b83fc60b29dd0543d  wlroots-0.20.2-2.fc45.x86_64.rpm
 84c33db3fd0b0d04e4fcd2a8dfc406679f61670a36bda2dc8efcb08af215c5e3  xcb-util-errors-1.0.1-8.fc45.x86_64.rpm
-d1befdaa3229a83a94d4b2404ca9c310599f30edbec2ceaf34453f7ce45f8fc9  xdg-desktop-portal-umbriel-nightly-0:0^20261116git.116e948-1.fc45.x86_64.rpm
+f8cae6d8e8c47c5f38021d1d8c6e38d1db526dcdaa7507bdbbbb1455cb9d7aa9  xdg-desktop-portal-umbriel-nightly-0:0^20261127git.da68a43-1.fc45.x86_64.rpm
 bb76e0df2cf7cda8a07f8bc67bc514f907802435bee7d6192ebdb3f32a0ce3f7  xrandr-1.5.4-3.fc45.x86_64.rpm
 2b586978f9ca1d7e420f6efea8c7130addad9be934d5827dcf09b69e85efd8c4  xwayland-satellite-0.8.3-1.fc45.x86_64.rpm
