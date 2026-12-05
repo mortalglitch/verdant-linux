@@ -19,6 +19,17 @@ if [ -L /usr/local ] && [ ! -e /usr/local ]; then
 fi
 cp -avf "/ctx/system_files"/. /
 
+### ujust recipe wiring — check-anticheat
+# The master justfile /usr/share/ublue-os/justfile is owned by the ublue-os-just
+# package (silverblue base) and imports its recipes by EXPLICIT path, so a recipe
+# dropped in via system_files (96-verdant-anticheat.just) is never loaded unless
+# it is imported here. Append the import — this is exactly what Bazzite does in
+# its 12-finalize.sh ("Add justfile imports"). The guard keeps a re-run of
+# build.sh idempotent (a fresh build container never needs it, but it is cheap).
+if ! grep -q '96-verdant-anticheat.just' /usr/share/ublue-os/justfile; then
+  echo 'import "/usr/share/ublue-os/just/96-verdant-anticheat.just"' >> /usr/share/ublue-os/justfile
+fi
+
 ### F45 base repos -> /etc/yum.repos.d/ (for bib's DNF4 manifest depsolve)
 # Fedora 45 moved the base repo definitions OUT of /etc/yum.repos.d/ and into
 # /usr/share/dnf5/repos.d/ (a DNF5-only location; /etc/yum.repos.d/ is now an
