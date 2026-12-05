@@ -45,6 +45,10 @@ cp -n /usr/share/dnf5/repos.d/*.repo /etc/yum.repos.d/ 2>/dev/null || true
 # them (first build on a new machine died in brand-iso with "could not read
 # volume label"), so they're baked in to make `just build-iso` work out of the
 # box on any Verdant machine. (mtools + ImageMagick are already in the base.)
+# sbsigntools ships sbverify, which the check-anticheat ujust recipe (see
+# system_files/usr/share/ublue-os/just/96-verdant-anticheat.just) uses to verify
+# the kernel's signature and to analyze enrolled MOK keys. The silverblue-main
+# base doesn't ship it, so it's added here.
 dnf5 -y install \
   btop just \
   gedit \
@@ -52,7 +56,8 @@ dnf5 -y install \
   grim slurp tesseract wl-clipboard libnotify \
   git-lfs \
   fastfetch \
-  genisoimage xorriso
+  genisoimage xorriso \
+  sbsigntools
 
 ### Tailscale — official stable repo (uBlue pattern: Aurora ships the same repo)
 # Fedora's tailscale RPM lags, so install from pkgs.tailscale.com. The repo
