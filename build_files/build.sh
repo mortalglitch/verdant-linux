@@ -328,14 +328,28 @@ nvim --headless "+Lazy! sync" +qa
 # in the Silverblue base). /etc/distrobox/distrobox.ini (system_files) holds
 # the declarative box list; the skel keyfile preselects Ghostty as the
 # terminal it spawns into.
+# Flathub fetches are network-dependent and transiently time out in CI
+# (curl [28] on a .commitmeta / object fetch). Retry each app with backoff so
+# one flaky fetch does not fail the whole image build; a hard failure after
+# every retry still fails the build (set -e), as it should.
+flatpak_install() {
+  local app="$1" tries=5 i
+  for i in $(seq 1 "$tries"); do
+    flatpak install -y --system flathub "$app" && return 0
+    echo ">> flatpak $app failed (attempt ${i}/${tries}); retrying in $((i * 15))s..."
+    sleep $((i * 15))
+  done
+  echo ">> flatpak $app failed after ${tries} attempts" >&2
+  return 1
+}
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-flatpak install -y --system flathub org.gnome.Loupe            # image viewer (crop/rotate/flip, EXIF/metadata)
-flatpak install -y --system flathub app.zen_browser.zen         # default browser (Firefox RPM removed above; /etc/xdg/mimeapps.list points http(s) here)
-flatpak install -y --system flathub io.github.kolunmi.Bazaar
-flatpak install -y --system flathub com.ranfdev.DistroShelf
-flatpak install -y --system flathub com.github.tchx84.Flatseal    # flatpak permission manager
-flatpak install -y --system flathub io.github.flattool.Warehouse  # flatpak remote/override manager
-flatpak install -y --system flathub it.mijorus.gearlever          # AppImage manager
+flatpak_install org.gnome.Loupe            # image viewer (crop/rotate/flip, EXIF/metadata)
+flatpak_install app.zen_browser.zen         # default browser (Firefox RPM removed above; /etc/xdg/mimeapps.list points http(s) here)
+flatpak_install io.github.kolunmi.Bazaar
+flatpak_install com.ranfdev.DistroShelf
+flatpak_install com.github.tchx84.Flatseal    # flatpak permission manager
+flatpak_install io.github.flattool.Warehouse  # flatpak remote/override manager
+flatpak_install it.mijorus.gearlever          # AppImage manager
 
 ### LumineCapture — screenshot/annotation tool (bound to Super+Print in the Verdant umbriel config)
 # wlr-screencopy backend (same protocol as grim) — no portal needed.
