@@ -45,6 +45,7 @@ enabled = [ "mortalglitch/keymap" ]
 
 [shell]
 font_family = "Caladea"
+polkit_agent = true
 settings_window_translucent = true
 telemetry_enabled = false
 
