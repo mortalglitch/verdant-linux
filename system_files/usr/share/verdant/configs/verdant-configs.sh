@@ -633,6 +633,14 @@ cmd_customize_umbriel() {
   fi
   [ -f "${XDG_UMBRIEL}/config.toml" ] || die "system config missing: ${XDG_UMBRIEL}/config.toml"
   mkdir -p "${HOME}/.config/umbriel"
+  # The guard above only covers config.toml, but the copy below replaces
+  # noctalia.toml too — a user-level theme/colors file must not be lost
+  # silently (back it up first, same .broken-<TS> convention as restore-*).
+  if [ -e "${HOME}/.config/umbriel/noctalia.toml" ]; then
+    cp -f "${HOME}/.config/umbriel/noctalia.toml" "${HOME}/.config/umbriel/noctalia.toml.broken-${TS}"
+    echo "Backed up your existing noctalia.toml to noctalia.toml.broken-${TS}"
+    prune_backups "${HOME}/.config/umbriel" "noctalia.toml" "broken"
+  fi
   cp -f "${XDG_UMBRIEL}/config.toml" "${XDG_UMBRIEL}/noctalia.toml" "${HOME}/.config/umbriel/"
   if has_ledger; then
     # Existing ledger: only the umbriel entries are new
