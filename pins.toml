@@ -4,23 +4,23 @@
 [base]
 image = "ghcr.io/ublue-os/silverblue-main"
 digest = "sha256:7d599814825e7494d0cd6906e7f65f75545540ae2c25068c27cf8556fa2cedca"
-pinned_at = "2026-12-05T04:30:41Z"
+pinned_at = "2026-12-12T15:34:48Z"
 
 # Top-level (Terra) packages — the moving targets pinning exists for.
 [top_level]
 ghostty = "1.3.1-3.fc45"
 greetd = "0.10.3-12.fc45"
-luciole-nightly = "0^20261128git.f2aaa9f-1.fc45"
+luciole-nightly = "1.1.0^20261212git.725d871-1.fc45"
 noctalia-greeter = "1.7.2-1.fc45"
-noctalia-nightly = "5.6.0^20261205git.16e4fbe-1.fc45"
-umbriel-nightly = "0^20261204git.298228b-1.fc45"
+noctalia-nightly = "5.7.0^20261210git.5793801-1.fc45"
+umbriel-nightly = "1.0.0^20261210git.3952b45-1.fc45"
 
 [nvidia]
 image = "ghcr.io/ublue-os/akmods-nvidia-open@sha256:196903fc1188b56262e7b57c281b1ed930f4abb1ee8531f65a9bcc4b67121854"
 tag = "main-45-7.2.15-300.fc45.x86_64"
 kernel = "7.2.15-300.fc45.x86_64"
 digest = "sha256:196903fc1188b56262e7b57c281b1ed930f4abb1ee8531f65a9bcc4b67121854"
-pinned_at = "2026-12-05T04:30:42Z"
+pinned_at = "2026-12-12T15:34:51Z"
 
 [[packages]]
 file = "ddcutil-3.0.2-1.fc45.x86_64.rpm"
@@ -175,20 +175,20 @@ arch = "noarch"
 sha256 = "dd4ae71cf70b0356cd3c06c60e3fa684fb71a4193c13915f4a309b47f8440bb1"
 
 [[packages]]
-file = "luciole-nightly-0:0^20261128git.f2aaa9f-1.fc45.x86_64.rpm"
+file = "luciole-nightly-0:1.1.0^20261212git.725d871-1.fc45.x86_64.rpm"
 name = "luciole-nightly"
-version = "0^20261128git.f2aaa9f"
+version = "1.1.0^20261212git.725d871"
 release = "1.fc45"
 arch = "x86_64"
-sha256 = "5868f924a8e313151aa7e69a75dae126bd5c9cdba5871319492cb9d1d3107047"
+sha256 = "978b2e58449784b82143d2d76bd9e53d947a3fd33b772334d8279bb8c1a1bc02"
 
 [[packages]]
-file = "luciole-nightly-bash-completion-0:0^20261128git.f2aaa9f-1.fc45.noarch.rpm"
+file = "luciole-nightly-bash-completion-0:1.1.0^20261212git.725d871-1.fc45.noarch.rpm"
 name = "luciole-nightly-bash-completion"
-version = "0^20261128git.f2aaa9f"
+version = "1.1.0^20261212git.725d871"
 release = "1.fc45"
 arch = "noarch"
-sha256 = "5204eaf3ac4cca0071d292befb5f1e11d300282159539ed7e3946cc2549ab055"
+sha256 = "5bda1d76e12de82e4cddd847a3fdeb52bb427e8816de2d5b166376ee0003c7c2"
 
 [[packages]]
 file = "md4c-0.5.3-2.fc45.x86_64.rpm"
@@ -223,12 +223,12 @@ arch = "x86_64"
 sha256 = "af71b249c583f8a8ff60ecea0d1bdf79b9031b1ff555edafc95053501043ab17"
 
 [[packages]]
-file = "noctalia-nightly-0:5.6.0^20261205git.16e4fbe-1.fc45.x86_64.rpm"
+file = "noctalia-nightly-0:5.7.0^20261210git.5793801-1.fc45.x86_64.rpm"
 name = "noctalia-nightly"
-version = "5.6.0^20261205git.16e4fbe"
+version = "5.7.0^20261210git.5793801"
 release = "1.fc45"
 arch = "x86_64"
-sha256 = "9c90fa0ae2b98f2e934d8ca0f98fb125a72e29649c0dc0afb11d535ac6aea55b"
+sha256 = "35797d595b0283ff5229ed73d522a1a5cb167c2436d319554178d20f42060812"
 
 [[packages]]
 file = "tomlplusplus-3.4.0-8.fc45.x86_64.rpm"
@@ -239,12 +239,20 @@ arch = "x86_64"
 sha256 = "f3ae3af984a168fc5eb2b0c6a12b6aab057bfc9bd40f5d280a99a50324d89d17"
 
 [[packages]]
-file = "umbriel-nightly-0:0^20261204git.298228b-1.fc45.x86_64.rpm"
+file = "umbriel-nightly-0:1.0.0^20261210git.3952b45-1.fc45.x86_64.rpm"
 name = "umbriel-nightly"
-version = "0^20261204git.298228b"
+version = "1.0.0^20261210git.3952b45"
 release = "1.fc45"
 arch = "x86_64"
-sha256 = "fd68700ecd414d252c9ce929ead3dfaea9cdf752d075baa0635189447d155bda"
+sha256 = "49677ec9ea8a1bd77f3bd4302680fd2267615ad60f567028e2cc7c0394006239"
+
+[[packages]]
+file = "umbriel-nightly-bash-completion-0:1.0.0^20261210git.3952b45-1.fc45.noarch.rpm"
+name = "umbriel-nightly-bash-completion"
+version = "1.0.0^20261210git.3952b45"
+release = "1.fc45"
+arch = "noarch"
+sha256 = "9408e8423b9fca557013d9274bd217c55bcbf15c991ea5ea9d026a64c5713877"
 
 [[packages]]
 file = "wlroots-0.20.2-2.fc45.x86_64.rpm"
@@ -263,12 +271,12 @@ arch = "x86_64"
 sha256 = "84c33db3fd0b0d04e4fcd2a8dfc406679f61670a36bda2dc8efcb08af215c5e3"
 
 [[packages]]
-file = "xdg-desktop-portal-umbriel-nightly-0:0^20261202git.f380332-1.fc45.x86_64.rpm"
+file = "xdg-desktop-portal-umbriel-nightly-0:1.0.0^20261209git.605ae52-1.fc45.x86_64.rpm"
 name = "xdg-desktop-portal-umbriel-nightly"
-version = "0^20261202git.f380332"
+version = "1.0.0^20261209git.605ae52"
 release = "1.fc45"
 arch = "x86_64"
-sha256 = "22cab658999c00499c60517421f82cc03fb2a9288a4e2b8858158800271f6f92"
+sha256 = "4cfda926e3aef66354e2841b76d6036bfa25a69443f4c776ff15ffbff6ddcaa9"
 
 [[packages]]
 file = "xdg-terminal-exec-0.14.4-1.fc45.noarch.rpm"
@@ -285,12 +293,4 @@ version = "1.5.4"
 release = "3.fc45"
 arch = "x86_64"
 sha256 = "bb76e0df2cf7cda8a07f8bc67bc514f907802435bee7d6192ebdb3f32a0ce3f7"
-
-[[packages]]
-file = "xwayland-satellite-0.8.3-1.fc45.x86_64.rpm"
-name = "xwayland-satellite"
-version = "0.8.3"
-release = "1.fc45"
-arch = "x86_64"
-sha256 = "2b586978f9ca1d7e420f6efea8c7130addad9be934d5827dcf09b69e85efd8c4"
 
