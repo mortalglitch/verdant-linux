@@ -4,15 +4,15 @@
 [base]
 image = "ghcr.io/ublue-os/silverblue-main"
 digest = "sha256:7d599814825e7494d0cd6906e7f65f75545540ae2c25068c27cf8556fa2cedca"
-pinned_at = "2026-12-12T15:34:48Z"
+pinned_at = "2026-12-20T11:48:50Z"
 
 # Top-level (Terra) packages — the moving targets pinning exists for.
 [top_level]
 ghostty = "1.3.1-3.fc45"
 greetd = "0.10.3-12.fc45"
-luciole-nightly = "1.1.0^20261212git.725d871-1.fc45"
-noctalia-greeter = "1.7.2-1.fc45"
-noctalia-nightly = "5.7.0^20261210git.5793801-1.fc45"
+luciole-nightly = "1.2.0^20261220git.189bbed-1.fc45"
+noctalia-greeter = "1.7.3-1.fc45"
+noctalia-nightly = "5.8.0^20261218git.0018fbb-1.fc45"
 umbriel-nightly = "1.0.0^20261210git.3952b45-1.fc45"
 
 [nvidia]
@@ -20,7 +20,7 @@ image = "ghcr.io/ublue-os/akmods-nvidia-open@sha256:196903fc1188b56262e7b57c281b
 tag = "main-45-7.2.15-300.fc45.x86_64"
 kernel = "7.2.15-300.fc45.x86_64"
 digest = "sha256:196903fc1188b56262e7b57c281b1ed930f4abb1ee8531f65a9bcc4b67121854"
-pinned_at = "2026-12-12T15:34:51Z"
+pinned_at = "2026-12-20T11:48:52Z"
 
 [[packages]]
 file = "ddcutil-3.0.2-1.fc45.x86_64.rpm"
@@ -175,20 +175,20 @@ arch = "noarch"
 sha256 = "dd4ae71cf70b0356cd3c06c60e3fa684fb71a4193c13915f4a309b47f8440bb1"
 
 [[packages]]
-file = "luciole-nightly-0:1.1.0^20261212git.725d871-1.fc45.x86_64.rpm"
+file = "luciole-nightly-0:1.2.0^20261220git.189bbed-1.fc45.x86_64.rpm"
 name = "luciole-nightly"
-version = "1.1.0^20261212git.725d871"
+version = "1.2.0^20261220git.189bbed"
 release = "1.fc45"
 arch = "x86_64"
-sha256 = "978b2e58449784b82143d2d76bd9e53d947a3fd33b772334d8279bb8c1a1bc02"
+sha256 = "cd0331779960ccc7feb23e9b459176705d68b91719460b6fabeb5d37e9b9dcb2"
 
 [[packages]]
-file = "luciole-nightly-bash-completion-0:1.1.0^20261212git.725d871-1.fc45.noarch.rpm"
+file = "luciole-nightly-bash-completion-0:1.2.0^20261220git.189bbed-1.fc45.noarch.rpm"
 name = "luciole-nightly-bash-completion"
-version = "1.1.0^20261212git.725d871"
+version = "1.2.0^20261220git.189bbed"
 release = "1.fc45"
 arch = "noarch"
-sha256 = "5bda1d76e12de82e4cddd847a3fdeb52bb427e8816de2d5b166376ee0003c7c2"
+sha256 = "119f975178cfdc38f37ccadf466526aa50559fcff28d1400c335e76e803401fc"
 
 [[packages]]
 file = "md4c-0.5.3-2.fc45.x86_64.rpm"
@@ -215,20 +215,20 @@ arch = "noarch"
 sha256 = "60f6ccc8b39fbec8204cd34740635153358a7a799067fbb5a4e395cdc851cf00"
 
 [[packages]]
-file = "noctalia-greeter-0:1.7.2-1.fc45.x86_64.rpm"
+file = "noctalia-greeter-0:1.7.3-1.fc45.x86_64.rpm"
 name = "noctalia-greeter"
-version = "1.7.2"
+version = "1.7.3"
 release = "1.fc45"
 arch = "x86_64"
-sha256 = "af71b249c583f8a8ff60ecea0d1bdf79b9031b1ff555edafc95053501043ab17"
+sha256 = "879c01415be634b4299c91c3798f6e8a4f438350468ef963d7ef1dd0185813d8"
 
 [[packages]]
-file = "noctalia-nightly-0:5.7.0^20261210git.5793801-1.fc45.x86_64.rpm"
+file = "noctalia-nightly-0:5.8.0^20261218git.0018fbb-1.fc45.x86_64.rpm"
 name = "noctalia-nightly"
-version = "5.7.0^20261210git.5793801"
+version = "5.8.0^20261218git.0018fbb"
 release = "1.fc45"
 arch = "x86_64"
-sha256 = "35797d595b0283ff5229ed73d522a1a5cb167c2436d319554178d20f42060812"
+sha256 = "73fe6127e676ac754a88436fc2a3c50c3d949993c35fd6b7c28017f53d2f17aa"
 
 [[packages]]
 file = "tomlplusplus-3.4.0-8.fc45.x86_64.rpm"
